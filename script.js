@@ -77,7 +77,7 @@ function generate() {
 //копирование
 function copyPass() {
     let text = passText.innerText;
-    if (text === "Нажми кнопку") {
+    if (text === "") {
         alert("Сначала создайте пароль!");
         return;
     }
