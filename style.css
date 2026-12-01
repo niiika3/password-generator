@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('pic/lala.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.box {
+    background-color: rgba(202, 255, 215, 0.95);
+    width: 400px;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dddddd;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.settings {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.settings p {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type="range"] {
+    display: block;
+    margin: 0 auto 15px;
+    width: 80%;
+    cursor: pointer;
+}
+
+.checks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.checks label {
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+.result-box {
+    background-color: rgba(187, 214, 194, 0.95);
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#pass-text {
+    font-family: monospace;
+    font-size: 20px;
+    margin: 0 0 8px 0;
+    word-break: break-all;
+    text-align: center;
+}
+
+#strength-text {
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    min-height: 18px;
+    text-align: center;
+}
+
+.buttons-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #45a049;
+}
+
+.btn.clear {
+    background-color: #f44336;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    font-size: 14px;
+    min-height: 18px;
+    margin: 8px 0;
+}
+
+.history {
+    margin-top: 15px;
+}
+
+.history h3 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.history ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.history li {
+    background-color: #f9f9f9;
+    padding: 6px;
+    margin: 4px 0;
+    border: 1px solid #ddd;
+    font-family: monospace;
+    text-align: center;
+    font-size: 13px;
+}

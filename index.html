@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Генератор паролей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="box">
+        <h1>Генератор паролей</h1>
+
+        <!-- настройки -->
+        <div class="settings">
+            <p>Длина пароля: <span id="len-text">12</span></p>
+            <input type="range" id="range" min="6" max="30" value="12">
+
+            <div class="checks">
+                <label><input type="checkbox" id="low" checked> Строчные (a-z)</label>
+                <label><input type="checkbox" id="up" checked> Заглавные (A-Z)</label>
+                <label><input type="checkbox" id="num" checked> Цифры (0-9)</label>
+                <label><input type="checkbox" id="sym"> Спецсимволы (!@#)</label>
+            </div>
+        </div>
+
+        <!-- результат -->
+        <p id="pass-text"></p>
+<p id="strength-text"></p>
+<div class="buttons-row">
+    <button class="btn" onclick="generate()">Сгенерировать</button>
+    <button class="btn" onclick="copyPass()">Скопировать</button>
+</div>
+
+        <!-- ошибка -->
+        <p id="error-msg" class="error"></p>
+
+        <!-- история -->
+        <div class="history">
+            <h3>История (последние 5)</h3>
+            <ul id="history-list"></ul>
+            <button class="btn clear" onclick="clearHistory()">Очистить</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
